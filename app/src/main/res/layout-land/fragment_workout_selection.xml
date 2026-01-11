@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cl_workout_selection_land"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4CAFCE"
+    android:padding="16dp">
+
+    <!-- Vertical guideline at 50% -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5"/>
+
+    <!-- Title across whole width -->
+    <TextView
+        android:id="@+id/tv_workout_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/workout_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:textAlignment="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- LEFT COLUMN: SELECTION CONTROLS -->
+
+    <!-- RIGHT COLUMN: ACTIONS -->
+
+    <TextView
+        android:id="@+id/tv_selected_category"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/category_default"
+        android:textAlignment="center"
+        android:textColor="#2C3E50"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_workout_title" />
+
+    <Button
+        android:id="@+id/btn_select_category"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#00796B"
+        android:padding="12dp"
+        android:text="@string/select_category"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_selected_category" />
+
+    <TextView
+        android:id="@+id/tv_selected_exercise"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/exercise_default"
+        android:textAlignment="center"
+        android:textColor="#2C3E50"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_select_category" />
+
+    <Button
+        android:id="@+id/btn_select_exercise"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#00796B"
+        android:padding="12dp"
+        android:text="@string/select_exercise"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_selected_exercise" />
+
+    <TextView
+        android:id="@+id/tv_selected_specific"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/specific_default"
+        android:textAlignment="center"
+        android:textColor="#2C3E50"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_select_exercise" />
+
+    <Button
+        android:id="@+id/btn_select_specific_exercise"
+        android:layout_width="278dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#00796B"
+        android:padding="12dp"
+        android:text="@string/select_specific_exercise"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_selected_specific" />
+
+    <!-- Moved GENERATE RANDOM here -->
+
+    <Button
+        android:id="@+id/btn_start_workout"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#FF6F61"
+        android:padding="12dp"
+        android:text="@string/start_workout"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toEndOf="@id/guideline_vertical"
+        app:layout_constraintTop_toBottomOf="@id/tv_workout_title" />
+
+    <Button
+        android:id="@+id/btn_generate_random"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#0077B6"
+        android:padding="12dp"
+        android:text="@string/generate_random"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toEndOf="@id/guideline_vertical"
+        app:layout_constraintTop_toBottomOf="@id/btn_start_workout" />
+
+    <LinearLayout
+        android:id="@+id/ll_drink_row"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toEndOf="@id/guideline_vertical"
+        app:layout_constraintTop_toBottomOf="@id/btn_generate_random">
+
+        <Button
+            android:id="@+id/btn_drink_water"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#29B6F6"
+            android:drawableTop="@drawable/baseline_local_drink_24"
+            android:padding="12dp"
+            android:text="@string/drink_water"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_hydration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:gravity="center_vertical"
+            android:text="@string/hydration_default"
+            android:textColor="#2C3E50"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progress_bar_workout"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        app:layout_constraintTop_toBottomOf="@id/ll_drink_row"
+        app:layout_constraintStart_toEndOf="@id/guideline_vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_back_to_main"
+        android:layout_width="278dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#0077B6"
+        android:padding="12dp"
+        android:text="@string/back_to_home"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toEndOf="@id/guideline_vertical"
+        app:layout_constraintTop_toBottomOf="@id/progress_bar_workout" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

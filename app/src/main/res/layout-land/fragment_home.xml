@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4CAFCE"
+    android:fitsSystemWindows="true"
+    android:padding="16dp">
+
+    <!-- Day -->
+
+    <!-- Steps -->
+
+    <!-- Hydration -->
+
+    <!-- Goal -->
+
+    <!-- Today Challenge -->
+
+    <!-- Button: Set Goal -->
+
+    <!-- Button: Select Workout -->
+
+    <!-- Button: View Progress -->
+
+    <TextView
+        android:id="@+id/tv_day_number"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="48dp"
+        android:text="@string/day_default"
+        android:textColor="#2C3E50"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/btn_set_goal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.5" />
+
+    <TextView
+        android:id="@+id/tv_steps"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/steps_default"
+        android:textColor="#2C3E50"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="@id/tv_day_number"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@id/tv_day_number"
+        app:layout_constraintTop_toBottomOf="@id/tv_day_number" />
+
+    <TextView
+        android:id="@+id/tv_hydration"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/hydration_default"
+        android:textColor="#2C3E50"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@id/tv_steps"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@id/tv_steps"
+        app:layout_constraintTop_toBottomOf="@id/tv_steps" />
+
+    <TextView
+        android:id="@+id/tv_goal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/goal_default"
+        android:textColor="#2C3E50"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@id/tv_hydration"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@id/tv_hydration"
+        app:layout_constraintTop_toBottomOf="@id/tv_hydration" />
+
+    <TextView
+        android:id="@+id/tv_challenge"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/challenge_default"
+        android:textColor="#2C3E50"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="@id/tv_goal"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@id/tv_goal"
+        app:layout_constraintTop_toBottomOf="@id/tv_goal" />
+
+    <Button
+        android:id="@+id/btn_set_goal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="64dp"
+        android:backgroundTint="#00796B"
+        android:text="@string/btn_set_goal"
+        android:textColor="#ffffff"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_day_number"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_workout_selection"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#00796B"
+        android:text="@string/btn_select_workout"
+        android:textColor="#ffffff"
+        app:layout_constraintEnd_toEndOf="@id/btn_set_goal"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@id/btn_set_goal"
+        app:layout_constraintTop_toBottomOf="@id/btn_set_goal" />
+
+    <Button
+        android:id="@+id/btn_view_progress"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#0077B6"
+        android:text="@string/btn_view_progress"
+        android:textColor="#ffffff"
+        app:layout_constraintEnd_toEndOf="@id/btn_workout_selection"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@id/btn_workout_selection"
+        app:layout_constraintTop_toBottomOf="@id/btn_workout_selection" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">FitGoalsPro</string>
+    <string name="history_title">Workout and Hydration History</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="reset_progress">Reset Progress</string>
+
+    <!-- Home screen defaults -->
+    <string name="day_default">Day: 1</string>
+    <string name="steps_default">Steps: 0</string>
+    <string name="hydration_default">Hydration: 0%</string>
+    <string name="goal_default">Goal: 500 steps</string>
+    <string name="challenge_default">Today Challenge: -</string>
+
+    <!-- Button labels -->
+    <string name="btn_set_goal">Set Goal</string>
+    <string name="btn_select_workout">Select Workout</string>
+    <string name="btn_view_progress">View Progress</string>
+
+    <!-- Workout Selection Screen -->
+    <string name="workout_title">Workout Selection</string>
+    <string name="category_default">Category: None</string>
+    <string name="select_category">SELECT CATEGORY</string>
+    <string name="exercise_default">Exercise: None</string>
+    <string name="select_exercise">SELECT EXERCISE</string>
+    <string name="specific_default">Specific: None</string>
+    <string name="select_specific_exercise">SELECT SPECIFIC EXERCISE</string>
+    <string name="generate_random">GENERATE RANDOM</string>
+    <string name="start_workout">START WORKOUT</string>
+    <string name="drink_water">DRINK WATER</string>
+
+
+    <string name="reset_progress_message">
+        Are you sure you want to delete all saved progress? This cannot be undone.
+    </string>
+    <string name="yes">Yes</string>
+    <string name="cancel">Cancel</string>
+</resources>
